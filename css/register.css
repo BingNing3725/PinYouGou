@@ -1,0 +1,169 @@
+.w {
+  width:1200px;
+  margin:0 auto;
+}
+header
+{
+  height:84px;
+  border-bottom:2px solid #c81523;
+}
+header .logo
+{
+  float: left;
+}
+.logo{
+  padding-top:18px;
+}
+.register_area
+{
+  height: 522px;
+  border:1px solid #ccc;
+  margin-top:20px;
+}
+.register_area h3{
+  height: 42px;
+  border-bottom: 1px dashed #ccc;
+  background-color :#ececec;
+  font-size:18px;
+  font-weight: 400;
+  line-height: 42px;
+  padding-left: 20px;
+}
+.login
+{
+  float:right;
+  margin-right:7px;
+  font-size: 14px;
+  padding:0 10px;
+}
+.login a
+{
+  color:#c81523;
+  text-decoration: underline;
+}
+.reg_form
+{
+  width:600px;
+  /* background-color: pink; */
+  margin:54px auto 0;
+}
+.reg_form label{
+  display: inline-block;
+  width:88px;
+  /* 右对齐 */
+  text-align: right;
+}
+.reg_form ul li
+{
+  margin-bottom: 20px;
+}
+.reg_form input
+{
+  width: 242px;
+  height: 37px;
+  border:1px solid #ccc;
+}
+.error{
+  color: #c81523;
+}
+.error_icon,
+.success_icon
+{
+  display: inline-block;
+  width:20px;
+  height:20px;
+  /* 文字和图片对齐 */
+  vertical-align: middle;
+}
+.error_icon
+{
+  background: url(../images/error.png) no-repeat;
+}
+.success
+{
+  color:rgb(35, 214, 182)
+}
+.success_icon
+{
+  background: url(../images/success.png) no-repeat;
+}
+.safe
+{
+  font-size: 12px;
+  padding-left:150px;
+}
+.safe em
+{
+  display: inline-block;
+  width: 50px;
+  height: 20px;
+  border:1px solid #ccc;
+  text-align: center;
+  padding:0 12px;
+  color: #fff;
+}
+.ruo
+{
+  background-color: #e64b4b;
+}
+.zhong
+{
+  background-color: rgb(238, 186, 44);
+}
+.qiang
+{
+  background-color: #2cdf22;
+}
+input[type=checkbox]
+{
+  width: 10px;
+  height: 10px;
+}
+.agree
+{
+  padding-left: 150px;
+}
+ .agree a{
+  color:rgb(62, 110, 241);
+ }
+.reg_form li:last-child
+{
+  padding-left:150px;
+}
+ .reg_form li:last-child input
+ {
+  
+  width:200px;
+  height: 23px;
+  background-color: #c81623;
+  color: #fff;
+  font-size: 14px;
+  line-height: 23px;
+ }
+ .mod_copyright {
+   padding-top: 20px;
+   text-align: center;
+ }
+
+ .mod_copyright ul {
+   display: inline-block;
+ }
+
+ .links li {
+   float: left;
+ }
+
+ .links li a {
+   margin: 0 10px;
+ }
+
+ .links li a:hover {
+   color: rgb(35, 110, 201);
+   text-decoration: underline;
+
+ }
+
+ .copyright {
+   line-height: 20px;
+   margin-top: 15px;
+ }

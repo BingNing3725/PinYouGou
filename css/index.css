@@ -1,0 +1,336 @@
+/* 字体图标声明 */
+@font-face {
+  font-family: 'icomoon';
+  src: url('../fonts/icomoon.eot?6rbfkj');
+  src: url('../fonts/icomoon.eot?6rbfkj#iefix') format('embedded-opentype'),
+    url('../fonts/icomoon.ttf?6rbfkj') format('truetype'),
+    url('../fonts/icomoon.woff?6rbfkj') format('woff'),
+    url('../fonts/icomoon.svg?6rbfkj#icomoon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+/* 中心板块 */
+.main{
+  width:980px;
+  height: 455px;
+  margin-left: 220px;
+}
+/* 焦点图 */
+.main .focus{
+  position: relative;
+  width:721px;
+  height: 100%;
+  float:left;
+  background-color: #0e42b4;
+}
+/* 热报 */
+.main .newsflash
+{
+  width:250px;
+  height: 100%;
+  float:right;
+  /* background-color: #8e1038; */
+}
+/* 左右按钮 */
+.next,
+.prev
+{
+  font-size: 16px;
+  position: absolute;
+  top:50%;
+  margin-top:-15px;
+  width: 20px;
+    height: 30px;
+    background: rgba(0, 0, 0, .5);
+    text-align: center;
+    line-height: 30px;
+}
+.next:hover,
+.prev:hover
+{
+  color:rgb(8, 88, 142);
+}
+.focus .prev{
+  left:0;
+  border-radius: 0 15px 15px 0;
+}
+.focus .next
+{
+  right:0;
+  border-radius: 15px 0 0 15px;
+}
+/* 图片切换 */
+.promo-nav {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  margin-left: -35px;
+  background: rgba(255, 255, 255, .5);
+  width: 70px;
+  height: 13px;
+  /* 圆角 */
+  border-radius: 7px;
+}
+.promo-nav li {
+  float: left;
+  width: 8px;
+  height: 8px;
+  background-color: #fff;
+  border-radius: 4px;
+  margin: 3px;
+  text-align: center;
+}
+.promo-nav .selected {
+  background-color: #ff5000;
+}
+.news
+{
+  height: 165px;
+  /* background-color: #f25c5c; */
+  border: 1px solid #e4e4e4;
+}
+.lifeservices
+{
+  height: 209px;
+  /* background-color: #2857d8; */
+  border:1px solid #e4e4e4;
+  border-top: 0;
+  /* 图标li会超出，直接切掉 */
+  overflow: hidden;
+}
+.bargain
+{
+  /* height:80px; */
+  margin-top:5px;
+}
+.news .news-hd {
+  height:33px;
+  border-bottom: 1px dotted #e4e4e4;
+  line-height: 33px;
+  padding :0 15px;
+}
+.news-hd h5{
+  float:left;
+  font-size:14px;
+  font-weight: 400;
+}
+.news-hd .more{
+  float:right;
+  font-size:12px;
+}
+.more::after
+{
+  font-family: 'icomoon';
+  content: "";
+}
+.news-bd{
+  padding:5px 15px 0;
+}
+.news-bd li
+{
+  height: 24px;
+  line-height: 24px;
+  /* 超出行的部分省略号 */
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.lifeservices ul{
+  width:252px;
+}
+.lifeservices li {
+  float:left;
+  /* margin-left:-1px;
+  margin-top:-1px; */
+  width:63px;
+  height: 71px;
+  border:1px solid #e4e4e4;
+  border-top: 0;
+  border-left: 0;
+  text-align: center;
+}
+.lifeservices ul li i 
+{
+  display: inline-block;
+  width:30px;
+  height: 30px;
+  margin-top:12px;
+  background-color: #33cb6d;
+}
+
+.lifeservices ul li:nth-of-type(1) i {background: url(../images/icons.png) no-repeat -17px -14px;}
+.lifeservices ul li:nth-of-type(2) i {background: url(../images/icons.png) no-repeat -79px -15px;}
+.lifeservices ul li:nth-of-type(3) i {background: url(../images/icons.png) no-repeat -142px -17px;}
+.lifeservices ul li:nth-of-type(4) i {background: url(../images/icons.png) no-repeat -206px -17px;}
+.lifeservices ul li:nth-of-type(5) i {background: url(../images/icons.png) no-repeat -17px -88px;}
+.lifeservices ul li:nth-of-type(6) i {background: url(../images/icons.png) no-repeat -79px -88px;}
+.lifeservices ul li:nth-of-type(7) i {background: url(../images/icons.png) no-repeat -139px -88px;}
+.lifeservices ul li:nth-of-type(8) i {background: url(../images/icons.png) no-repeat -206px -88px;}
+.lifeservices ul li:nth-of-type(9) i {background: url(../images/icons.png) no-repeat -15px -159px;}
+.lifeservices ul li:nth-of-type(10) i {background: url(../images/icons.png) no-repeat -77px -158px;}
+.lifeservices ul li:nth-of-type(11) i {background: url(../images/icons.png) no-repeat -139px -158px;}
+.lifeservices ul li:nth-of-type(12) i {background: url(../images/icons.png) no-repeat -206px -158px;}
+
+/* < !-- 推荐模块 --> */
+.recom
+{
+  height: 163px;
+  background-color: #ebebeb;
+  margin-top:12px;
+}
+.recom .recom-le
+{
+  float: left;
+  width:205px;
+  height: 100%;
+  background-color: #5c5251;
+  text-align: center;
+  padding-top:35px;
+}
+.recom-ri
+{
+  float: left;
+  width:994px;
+  height: 100%;
+  background-color: #ebebeb;
+}
+.recom-ri li {
+  position: relative;
+  float: left;
+}
+.recom-ri img
+{
+  width:248px;
+  height: 163px;
+}
+/* 前三个图片的后面有竖线 */
+.recom-ri li:nth-child(-n+3)::after
+{
+  content: "";
+  position: absolute;
+  top:10px;
+  right:0px;
+  width:1px;
+  height:145px;
+  background-color:#bbb;
+}
+/* 猜你喜欢 */
+.love 
+{
+  height: 283px;
+  /* background-color: #ff5000; */
+  margin-top:20px;
+}
+.love .lovedt
+{
+  height: 48px;
+  line-height: 48px;
+}
+.lovedt .cai
+{
+  float: left;
+  font-size: 16px;
+}
+.lovedt .huan
+{
+  float: right;
+  margin-right:30px;
+  font-size: 16px;
+}
+.lovedt .huan::after
+{
+  font-family: 'icomoon';
+  content:"";
+}
+.love .lovedb{
+  height:233px; 
+}
+.lovedb li {
+  float: left;
+}
+.lovedb li img 
+{
+ width:200px;
+  height:223px;
+}
+/* 家用电器 */
+.jiadian .box_hd1{
+  height: 30px;
+  border-bottom:2px solid #c81623;
+}
+.box_hd1 h3{
+  float:left;
+  font-size:18px;
+  color:#c81623;
+  font-weight: 400;
+}
+.tab_list1{
+  float: right;
+  height: 30px;
+}
+.tab_list1 ul li{
+  float: left;
+}
+.tab_list1 li a
+{
+  padding:0 15px;
+}
+.floor .w
+{
+  margin-top:30px;
+}
+.box_bd1
+{
+  height: 361px;
+
+}
+.tab_list_item1>div
+{
+  float:left;
+  height: 361px;
+}
+.col_210
+{
+  width: 210px;
+  background-color:#f9f9f9;
+  text-align: center;
+}
+.col_210 ul
+{
+  padding-left:12px;
+}
+.col_210 ul li{
+  float: left;
+  width:85px;
+  height: 34px;
+  border-bottom: 1px solid #ccc;
+  text-align: center;
+  line-height: 33px;
+  margin-right:10px;
+}
+.col_329{
+  width:329px;
+}
+.col_329 a img {
+  vertical-align:"middle";
+}
+.col_221{
+  width:221px;
+  border-right:1px solid #ededed;
+}
+.col_219
+{
+  width: 219px;
+}
+.bb
+{
+  display: block;
+  border-bottom:1px solid #ccc;
+}
+/* 手机 */
+.shouji .box_hd1 {
+  height: 30px;
+  border-bottom: 2px solid #c81623;
+}
+/* 按理来说各个楼层的图片的值不一样，要重新写，但是现在先不写，先用上面的 */
